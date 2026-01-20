@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Your Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ShopEasy</a>
+            <div class="nav-links">
+                <a href="index.html">Catalogue</a>
+                <a href="cart.html" class="active cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="cart-header">
+            <h1>Your Shopping Cart</h1>
+            <a href="index.html" class="continue-shopping">
+                <i class="fas fa-arrow-left"></i> Continue Shopping
+            </a>
+        </div>
+
+        <div class="cart-layout">
+            <!-- Cart Items Section -->
+            <div class="cart-items-section">
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be loaded here -->
+                    <div class="empty-cart-message" id="emptyCartMessage">
+                        <i class="fas fa-shopping-cart fa-3x"></i>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some products from our catalogue</p>
+                        <a href="index.html" class="btn btn-primary">Browse Products</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary Section -->
+            <div class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="shipping">$5.99</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (10%)</span>
+                        <span id="tax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                </div>
+
+                <!-- Checkout Options (UI Only) -->
+                <div class="checkout-options">
+                    <h3>Checkout Options</h3>
+                    
+                    <div class="payment-methods">
+                        <div class="payment-option">
+                            <input type="radio" id="creditCard" name="payment" checked>
+                            <label for="creditCard">
+                                <i class="fas fa-credit-card"></i>
+                                Credit Card
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="paypal" name="payment">
+                            <label for="paypal">
+                                <i class="fab fa-paypal"></i>
+                                PayPal
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="applePay" name="payment">
+                            <label for="applePay">
+                                <i class="fab fa-apple"></i>
+                                Apple Pay
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="shipping-methods">
+                        <h4>Shipping Method</h4>
+                        <select class="shipping-select">
+                            <option value="standard">Standard Shipping (3-5 days) - $5.99</option>
+                            <option value="express">Express Shipping (1-2 days) - $12.99</option>
+                            <option value="overnight">Overnight Shipping - $24.99</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-checkout" id="checkoutBtn">
+                        <i class="fas fa-lock"></i> Proceed to Checkout
+                    </button>
+                    
+                    <p class="checkout-note">
+                        <i class="fas fa-info-circle"></i>
+                        This is a UI demonstration only. No actual purchase will be made.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 ShopEasy. All rights reserved.</p>
+            <p>Task due: Wednesday, 10th December 2025</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="cart.js"></script>
+</body>
+</html>
